@@ -126,7 +126,7 @@ export default function AdminStatisticsPage() {
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">
-              Deliveries Completed
+               Deliveries Completed(kuintal)
             </label>
             <input
               type="number"
