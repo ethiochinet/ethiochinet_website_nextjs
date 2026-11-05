@@ -130,7 +130,7 @@ const organizationSchema = {
       },
       knowsAbout: [
         'AI-powered freight logistics',
-        'AI-enabled logistics services',
+        'AI-powered logistics services',
         'Cargo transportation',
         'AI freight matching',
         'Truck and driver matching',

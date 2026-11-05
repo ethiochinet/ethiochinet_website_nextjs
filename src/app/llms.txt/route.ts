@@ -9,7 +9,7 @@ const body = `# ${siteConfig.company}
 
 > ${siteConfig.tagline}. ${siteConfig.name} is an AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey.
 
-Also known as: ${siteConfig.alternateNames.join(', ')}. ${siteConfig.company} is an AI-enabled logistics service provider for cargo and freight transport.
+Also known as: ${siteConfig.alternateNames.join(', ')}. ${siteConfig.company} is an AI-powered logistics service provider for cargo and freight transport.
 
 ${siteConfig.name} is based in ${siteConfig.address.city}, ${siteConfig.address.country}, and serves freight transportation across Ethiopia, including the Djibouti–Addis corridor. The platform runs on three integrated mobile apps:
 

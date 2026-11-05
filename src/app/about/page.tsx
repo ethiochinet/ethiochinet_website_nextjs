@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: 'About Ethiochinet | Our Story, Mission & Vision',
   description:
     'Ethiochinet is an AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey.',
-  keywords: ['about Ethiochinet', 'Ethiochinet Logistics', 'chinet logistics', 'AI enabled logistics service provider', 'Ethiopia logistics company', 'digital freight startup Ethiopia', 'logistics technology Addis Ababa'],
+  keywords: ['about Ethiochinet', 'Ethiochinet Logistics', 'chinet logistics', 'AI-powered logistics service provider', 'Ethiopia logistics company', 'digital freight startup Ethiopia', 'logistics technology Addis Ababa'],
   alternates: { canonical: url },
   openGraph: {
     url,
