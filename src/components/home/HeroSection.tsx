@@ -49,17 +49,14 @@ const StatCounter = ({ value, suffix = '' }: { value: number; suffix?: string })
 
 export default function HeroSection() {
   const { t } = useTranslation();
-  const [mounted, setMounted] = useState(false);
   const [stats, setStats] = useState<Statistics>({
     registeredDrivers: 0,
     freightPosted: 0,
     deliveriesCompleted: 0,
     citiesServed: 0
   });
-  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    setMounted(true);
     fetchStatistics();
   }, []);
 
@@ -74,14 +71,8 @@ export default function HeroSection() {
       }
     } catch (error) {
       console.error('Error fetching statistics:', error);
-    } finally {
-      setLoading(false);
     }
   };
-
-  if (!mounted || loading) {
-    return null;
-  }
 
   return (
     <section className="relative min-h-screen bg-gradient-to-br from-teal-50 via-white to-blue-50 overflow-hidden">
