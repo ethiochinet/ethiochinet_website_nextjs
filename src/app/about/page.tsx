@@ -7,7 +7,7 @@ const url = `${siteConfig.url}/about`;
 export const metadata: Metadata = {
   title: 'About Ethiochinet | Our Story, Mission & Vision',
   description:
-    'Ethiochinet is an AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey.',
+    'Ethiochinet is an AI-powered freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey.',
   keywords: ['about Ethiochinet', 'Ethiochinet Logistics', 'chinet logistics', 'AI-powered logistics service provider', 'Ethiopia logistics company', 'digital freight startup Ethiopia', 'logistics technology Addis Ababa'],
   alternates: { canonical: url },
   openGraph: {
@@ -26,7 +26,7 @@ const aboutSchema = {
   url,
   name: 'About Ethiochinet Logistics',
   description:
-    'Ethiochinet Logistics is an AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey. The company operates three integrated apps: Ethiochinet Freight Owner, Ethiochinet Driver, and Ethiochinet Vehicle Owner.',
+    'Ethiochinet Logistics is an AI-powered freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey. The company operates three integrated apps: Ethiochinet Freight Owner, Ethiochinet Driver, and Ethiochinet Vehicle Owner.',
   isPartOf: { '@id': `${siteConfig.url}/#website` },
   about: { '@id': `${siteConfig.url}/#organization` },
   breadcrumb: {

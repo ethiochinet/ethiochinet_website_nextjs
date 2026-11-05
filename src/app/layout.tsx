@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     siteName: siteConfig.company,
     title: `${siteConfig.name} | AI-Powered Freight Logistics in Ethiopia`,
     description:
-      "An AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey.",
+      "An AI-powered freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey.",
     images: [
       {
         url: siteConfig.ogImage,
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     creator: siteConfig.twitterHandle,
     title: `${siteConfig.name} | AI-Powered Freight Logistics in Ethiopia`,
     description:
-      "AI-native freight logistics: Ethiochinet matches freight owners with the most suitable available trucks and drivers and optimizes the whole journey.",
+      "AI-powered freight logistics: Ethiochinet matches freight owners with the most suitable available trucks and drivers and optimizes the whole journey.",
     images: [siteConfig.ogImage],
   },
   alternates: {
@@ -109,7 +109,7 @@ const organizationSchema = {
         height: 120,
       },
       description:
-        "Ethiochinet Logistics is an AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey. It operates three integrated applications: Ethiochinet Freight Owner, Ethiochinet Driver, and Ethiochinet Vehicle Owner.",
+        "Ethiochinet Logistics is an AI-powered freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey. It operates three integrated applications: Ethiochinet Freight Owner, Ethiochinet Driver, and Ethiochinet Vehicle Owner.",
       slogan: siteConfig.tagline,
       email: siteConfig.email,
       telephone: siteConfig.phone,

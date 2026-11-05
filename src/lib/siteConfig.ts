@@ -3,7 +3,7 @@ export const siteConfig = {
   company: 'Ethiochinet Logistics',
   url: 'https://ethiochinet.com',
   description:
-    "Ethiochinet is an AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey. Three integrated apps — Ethiochinet Freight Owner, Ethiochinet Driver, and Ethiochinet Vehicle Owner — power AI freight matching, digital agreements, and real-time tracking across Ethiopia.",
+    "Ethiochinet is an AI-powered freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey. Three integrated apps — Ethiochinet Freight Owner, Ethiochinet Driver, and Ethiochinet Vehicle Owner — power AI freight matching, digital agreements, and real-time tracking across Ethiopia.",
   tagline: 'AI-Powered Freight Logistics',
   alternateNames: ['Ethiochinet', 'Chinet', 'Chinet Logistics'],
   keywords: [
@@ -17,7 +17,7 @@ export const siteConfig = {
     'AI-powered logistics service provider in Ethiopia',
     'AI-powered freight logistics',
     'AI freight logistics Ethiopia',
-    'AI-native logistics platform',
+    'AI-powered logistics platform',
     'AI freight matching Ethiopia',
     'intelligent truck matching Ethiopia',
     'find available trucks Ethiopia',

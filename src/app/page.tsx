@@ -17,13 +17,13 @@ const base = siteConfig.url;
 export const metadata: Metadata = {
   title: `${siteConfig.company} | AI-Powered Freight Logistics in Ethiopia`,
   description:
-    "Ethiochinet is an AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey. Post freight, sign digital agreements, track cargo in real-time, and manage your fleet from three integrated apps.",
+    "Ethiochinet is an AI-powered freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey. Post freight, sign digital agreements, track cargo in real-time, and manage your fleet from three integrated apps.",
   alternates: { canonical: base },
   openGraph: {
     url: base,
     title: `${siteConfig.company} | AI-Powered Freight Logistics in Ethiopia`,
     description:
-      "AI-native freight logistics for Ethiopia — Ethiochinet Freight Owner, Driver, and Vehicle Owner apps match freight with the most suitable available trucks and drivers.",
+      "AI-powered freight logistics for Ethiopia — Ethiochinet Freight Owner, Driver, and Vehicle Owner apps match freight with the most suitable available trucks and drivers.",
     images: [{ url: siteConfig.ogImage, width: 1200, height: 630 }],
   },
 };
@@ -35,7 +35,7 @@ const homePageSchema = {
   url: base,
   name: `${siteConfig.company} | AI-Powered Freight Logistics in Ethiopia`,
   description:
-    "Ethiochinet Logistics is an AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey, delivered through three integrated apps for freight owners, drivers, and vehicle owners.",
+    "Ethiochinet Logistics is an AI-powered freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey, delivered through three integrated apps for freight owners, drivers, and vehicle owners.",
   isPartOf: { '@id': `${base}/#website` },
   about: { '@id': `${base}/#organization` },
   mainEntity: {

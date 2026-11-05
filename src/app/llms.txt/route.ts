@@ -7,7 +7,7 @@ const base = siteConfig.url;
 // Plain-text summary for AI assistants and answer engines (https://llmstxt.org).
 const body = `# ${siteConfig.company}
 
-> ${siteConfig.tagline}. ${siteConfig.name} is an AI-native freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey.
+> ${siteConfig.tagline}. ${siteConfig.name} is an AI-powered freight logistics platform that intelligently connects freight owners with the most suitable available trucks and drivers while optimizing the entire transportation journey.
 
 Also known as: ${siteConfig.alternateNames.join(', ')}. ${siteConfig.company} is an AI-powered logistics service provider for cargo and freight transport.
 
