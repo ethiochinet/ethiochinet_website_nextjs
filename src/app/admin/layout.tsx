@@ -18,7 +18,8 @@ import {
   HiVideoCamera,
   HiLogout,
   HiMenu,
-  HiX
+  HiX,
+  HiCash
 } from 'react-icons/hi';
 
 const navigation = [
@@ -34,6 +35,7 @@ const navigation = [
   { name: 'FAQs', href: '/admin/faqs', icon: HiQuestionMarkCircle },
   { name: 'Statistics', href: '/admin/statistics', icon: HiChartBar },
   { name: 'Subscriptions', href: '/admin/subscriptions', icon: HiMail },
+  { name: 'Payroll', href: '/admin/payroll', icon: HiCash },
 ];
 
 export default function AdminLayout({
@@ -83,7 +85,7 @@ export default function AdminLayout({
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 print:bg-white">
       {/* Mobile sidebar overlay */}
       {sidebarOpen && (
         <div 
@@ -93,7 +95,7 @@ export default function AdminLayout({
       )}
 
       {/* Sidebar */}
-      <div className={`fixed inset-y-0 left-0 transform ${sidebarOpen ? 'translate-x-0' : '-translate-x-full'} lg:translate-x-0 transition duration-200 ease-in-out z-30 w-64 bg-white shadow-lg`}>
+      <div className={`print:hidden fixed inset-y-0 left-0 transform ${sidebarOpen ? 'translate-x-0' : '-translate-x-full'} lg:translate-x-0 transition duration-200 ease-in-out z-30 w-64 bg-white shadow-lg`}>
         <div className="h-full flex flex-col">
           <div className="flex items-center justify-between h-16 px-4 bg-teal-600">
             <span className="text-white font-bold text-lg">Ethiochinet Admin</span>
@@ -107,7 +109,7 @@ export default function AdminLayout({
 
           <nav className="flex-1 overflow-y-auto py-4">
             {navigation.map((item) => {
-              const isActive = pathname === item.href;
+              const isActive = pathname === item.href || pathname.startsWith(`${item.href}/`);
               const Icon = item.icon;
               return (
                 <Link
@@ -140,9 +142,9 @@ export default function AdminLayout({
       </div>
 
       {/* Main content */}
-      <div className="lg:pl-64">
+      <div className="lg:pl-64 print:pl-0">
         {/* Top header */}
-        <header className="bg-white shadow-sm h-16 flex items-center px-4 lg:px-8">
+        <header className="print:hidden bg-white shadow-sm h-16 flex items-center px-4 lg:px-8">
           <button
             onClick={() => setSidebarOpen(true)}
             className="lg:hidden text-gray-500 hover:text-gray-700"
@@ -157,7 +159,7 @@ export default function AdminLayout({
         </header>
 
         {/* Page content */}
-        <main className="p-4 lg:p-8">
+        <main className="p-4 lg:p-8 print:p-0">
           {children}
         </main>
       </div>
