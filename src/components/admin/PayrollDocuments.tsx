@@ -1,3 +1,5 @@
+import Image from 'next/image';
+import logo from '@/app/icon.png';
 import { PayrollRun, ETHIOPIAN_MONTHS, formatBirr } from '@/lib/payroll';
 
 // Printable versions of the monthly payroll sheet and the two government
@@ -34,6 +36,9 @@ function FormHeader({ title, subtitle }: { title: string; subtitle: string }) {
           <td className={`${cell} text-center text-[11px]`}>
             <div className="font-semibold">{title}</div>
             <div>{subtitle}</div>
+          </td>
+          <td className={`${cell} w-20 text-center align-middle`}>
+            <Image src={logo} alt="Ethiochinet Logistics" className="w-16 h-16 mx-auto" />
           </td>
         </tr>
       </tbody>
@@ -388,7 +393,8 @@ export function PayrollSheet({ run }: { run: PayrollRun }) {
   const month = ETHIOPIAN_MONTHS[run.month - 1];
   return (
     <div className="payroll-doc text-[10px] leading-tight text-black">
-      <div className="text-center mb-3">
+      <div className="relative text-center mb-3">
+        <Image src={logo} alt="Ethiochinet Logistics" className="absolute left-0 top-0 w-20 h-20" />
         <div className="text-[15px] font-bold">{run.company.name}</div>
         {run.company.nameAmharic && <div className="text-[12px]">{run.company.nameAmharic}</div>}
         <div className="text-[13px] font-semibold mt-1">

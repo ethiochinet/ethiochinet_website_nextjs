@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { HiPlus, HiSave, HiX, HiEye } from 'react-icons/hi';
 import { toast } from 'sonner';
 import DataTable from '@/components/admin/DataTable';
+import PayrollReport from '@/components/admin/PayrollReport';
 import {
   Employee,
   CompanyInfo,
@@ -16,7 +17,7 @@ import {
   periodLabel,
 } from '@/lib/payroll';
 
-type Tab = 'runs' | 'employees' | 'company';
+type Tab = 'runs' | 'employees' | 'company' | 'report';
 
 const EMPTY_EMPLOYEE: Employee = {
   fullName: '',
@@ -244,6 +245,7 @@ export default function AdminPayrollPage() {
             ['runs', 'Payroll Runs'],
             ['employees', `Employees (${employees.length})`],
             ['company', 'Company Info'],
+            ['report', 'Report'],
           ] as [Tab, string][]
         ).map(([key, label]) => (
           <button
@@ -285,6 +287,8 @@ export default function AdminPayrollPage() {
           searchPlaceholder="Search employees..."
         />
       )}
+
+      {tab === 'report' && <PayrollReport runs={runs} />}
 
       {tab === 'company' && (
         <div className="bg-white rounded-xl shadow-sm p-8">
